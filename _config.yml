@@ -1,0 +1,8 @@
+title: Piyumipat
+description: AI and automation projects, experiments, and writing by Piyumipat.
+url: https://piyumipat.github.io
+baseurl: ""
+markdown: kramdown
+exclude:
+  - README.md
+  - docs/
