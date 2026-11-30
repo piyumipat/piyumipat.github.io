@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 410" role="img" aria-labelledby="title desc">
+  <title id="title">Three agents working together</title>
+  <desc id="desc">A scheduling agent exchanges information with machine and transport agents, which also communicate with each other.</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#292044"/><stop offset="1" stop-color="#17172e"/></linearGradient>
+    <marker id="arrow" markerUnits="userSpaceOnUse" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="14" refY="8" orient="auto"><path d="M2 2 14 8 2 14Z" fill="#7be8f7"/></marker>
+    <marker id="arrow-start" markerUnits="userSpaceOnUse" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="2" refY="8" orient="auto"><path d="M14 2 2 8 14 14Z" fill="#7be8f7"/></marker>
+  </defs>
+  <rect x="1" y="1" width="638" height="408" rx="22" fill="#171429" stroke="#68528e" stroke-opacity=".7" stroke-width="2"/>
+  <g fill="none" stroke="#7be8f7" stroke-width="3" marker-start="url(#arrow-start)" marker-end="url(#arrow)">
+    <path d="M239 136 160 273"/>
+    <path d="M401 136 480 273"/>
+    <path d="M282 328 H358"/>
+  </g>
+  <g fill="url(#panel)" stroke="#ad80e7" stroke-width="2">
+    <rect x="190" y="36" width="260" height="100" rx="18"/>
+    <rect x="40" y="273" width="242" height="105" rx="18"/>
+    <rect x="358" y="273" width="242" height="105" rx="18"/>
+  </g>
+  <g fill="#f5f1ff" font-family="Avenir Next, Segoe UI, sans-serif" font-size="25" font-weight="700" text-anchor="middle">
+    <text x="320" y="95">Scheduling agent</text>
+    <text x="161" y="334">Machine agent</text>
+    <text x="479" y="334">Transport agent</text>
+  </g>
+  <text x="320" y="227" fill="#b9f3fa" font-family="Avenir Next, Segoe UI, sans-serif" font-size="20" text-anchor="middle">Communicate &amp; coordinate</text>
+</svg>

@@ -1,0 +1,9 @@
+flowchart TD
+    G[Goal and observations] --> C[Conventional decision-making]
+    G --> L[LLM-based decision-making]
+
+    C --> T[Available functions]
+    L --> T
+
+    T --> E[Environment]
+    E -->|Feedback| G

@@ -1,0 +1,15 @@
+sequenceDiagram
+    participant U as User
+    participant A as Application
+    participant M as LLM
+    participant T as Tool
+
+    U->>A: User request
+    A->>M: Request and tool definitions
+    M->>A: Tool call request
+    A->>A: Validate and authorize
+    A->>T: Execute function
+    T-->>A: Tool result
+    A->>M: Provide result
+    M-->>A: Generate answer
+    A-->>U: Final response

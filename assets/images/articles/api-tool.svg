@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1010 240" role="img" aria-labelledby="title desc">
+  <title id="title">Tool backed by an external API</title>
+  <desc id="desc">The agent application exchanges calls and results with a tool function. The tool function exchanges requests and responses with an external API.</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1">
+      <stop stop-color="#292044"/>
+      <stop offset="1" stop-color="#17172e"/>
+    </linearGradient>
+    <marker id="arrow-left" markerUnits="userSpaceOnUse" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="2" refY="8" orient="auto">
+      <path d="M14 2 2 8 14 14Z" fill="#7be8f7"/>
+    </marker>
+    <marker id="arrow-right" markerUnits="userSpaceOnUse" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="14" refY="8" orient="auto">
+      <path d="M2 2 14 8 2 14Z" fill="#7be8f7"/>
+    </marker>
+  </defs>
+  <style>
+    .node { fill: url(#panel); stroke: #ad80e7; stroke-width: 2; }
+    .accent { stroke: #7be8f7; }
+    .node-label { fill: #f5f1ff; font-family: Avenir Next, Segoe UI, sans-serif; font-size: 21px; font-weight: 700; text-anchor: middle; }
+    .edge-label { fill: #c8bddb; font-family: Avenir Next, Segoe UI, sans-serif; font-size: 15px; text-anchor: middle; }
+    .exchange { fill: none; stroke: #7be8f7; stroke-width: 3.4; stroke-linecap: round; marker-start: url(#arrow-left); marker-end: url(#arrow-right); }
+  </style>
+  <rect x="1" y="1" width="1008" height="238" rx="22" fill="#171429" stroke="#68528e" stroke-opacity=".7" stroke-width="2"/>
+
+  <path class="exchange" d="M278 120 H382"/>
+  <path class="exchange" d="M628 120 H732"/>
+
+  <rect class="node accent" x="50" y="70" width="210" height="100" rx="16"/>
+  <text class="node-label" x="155" y="127">Agent application</text>
+  <rect class="node" x="400" y="70" width="210" height="100" rx="16"/>
+  <text class="node-label" x="505" y="127">Tool function</text>
+  <rect class="node" x="750" y="70" width="210" height="100" rx="16"/>
+  <text class="node-label" x="855" y="127">External API</text>
+
+  <text class="edge-label" x="330" y="91">call + result</text>
+  <text class="edge-label" x="680" y="91">API exchange</text>
+</svg>

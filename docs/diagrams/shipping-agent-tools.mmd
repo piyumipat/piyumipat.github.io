@@ -1,0 +1,8 @@
+flowchart TD
+    U[User request] --> A[Agent]
+    A <-->|Weight calculation| L[Local Python tool]
+    A <--> C[MCP client]
+    C <--> S[MCP server]
+    S <--> R[Retrieve rates]
+    S --> P[Server permission check]
+    P --> B[Create shipment]

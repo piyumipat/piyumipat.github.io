@@ -1,13 +1,13 @@
 ---
 layout: default
-title: Writing
+title: Articles
 description: Notes and articles on AI and automation projects.
 permalink: /articles/
 ---
 
 <header class="page-intro">
   <p class="eyebrow">Field notes</p>
-  <h1>Writing</h1>
+  <h1>Articles</h1>
   <p>Concise explorations of the concepts, choices, and evidence behind the projects.</p>
 </header>
 
@@ -15,8 +15,9 @@ permalink: /articles/
 <div class="project-list">
 {% for post in site.posts %}
   <a class="project-card" href="{{ post.url | relative_url }}">
-    <span class="card-kicker">Article</span>
+    <span class="card-kicker">Article · {{ post.date | date: '%d %B %Y' }}</span>
     <h2>{{ post.title | escape }}</h2>
+    <p>{{ post.description | escape }}</p>
     <span class="card-cta">Read article</span>
   </a>
 {% endfor %}
@@ -24,8 +25,7 @@ permalink: /articles/
 {% else %}
 <div class="empty-state">
   <span class="empty-symbol" aria-hidden="true">✦</span>
-  <h2>First note in progress.</h2>
-  <p>The Agent Tool Use article is being written. Explore the project while the writing desk takes shape.</p>
-  <a class="text-link" href="{{ '/projects/agent-tool-use/' | relative_url }}">Explore Agent Tool Use</a>
+  <h2>Articles in progress.</h2>
+  <p>Articles will appear here as they are prepared.</p>
 </div>
 {% endif %}

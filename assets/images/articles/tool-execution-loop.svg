@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="title desc">
+  <title id="title">Tools within the agent loop</title>
+  <desc id="desc">A goal reaches the LLM, which decides whether a tool is needed. If so, the application validates the request, executes the tool, observes its result, and feeds that result back to the LLM. If no tool is needed, the agent answers or asks the user.</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1">
+      <stop stop-color="#292044"/>
+      <stop offset="1" stop-color="#17172e"/>
+    </linearGradient>
+    <marker id="arrow-cyan" markerUnits="userSpaceOnUse" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="14" refY="8" orient="auto"><path d="M2 2 14 8 2 14Z" fill="#7be8f7"/></marker>
+    <marker id="arrow-violet" markerUnits="userSpaceOnUse" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="14" refY="8" orient="auto"><path d="M2 2 14 8 2 14Z" fill="#c69bfa"/></marker>
+  </defs>
+  <style>
+    .node { fill: url(#panel); stroke: #ad80e7; stroke-width: 2; }
+    .accent { stroke: #7be8f7; }
+    .label { fill: #f5f1ff; font-family: Avenir Next, Segoe UI, sans-serif; font-size: 21px; font-weight: 700; text-anchor: middle; }
+    .branch { fill: #c8bddb; font-family: Avenir Next, Segoe UI, sans-serif; font-size: 17px; }
+    .feedback-label { fill: #d8b5ff; }
+    .edge { fill: none; stroke: #7be8f7; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#arrow-cyan); }
+    .feedback { fill: none; stroke: #c69bfa; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; marker-end: url(#arrow-violet); }
+  </style>
+  <rect x="1" y="1" width="958" height="558" rx="22" fill="#171429" stroke="#68528e" stroke-opacity=".7" stroke-width="2"/>
+
+  <!-- The return path has its own lane outside the answer branch. -->
+  <path class="edge" d="M480 94 V136"/>
+  <path class="edge" d="M480 220 V243"/>
+  <path class="edge" d="M360 310 H196 Q178 310 178 328 V413"/>
+  <path class="edge" d="M600 310 H647"/>
+  <path class="edge" d="M300 460 H345"/>
+  <path class="edge" d="M602 460 H647"/>
+  <path class="feedback" d="M904 460 H932 Q949 460 949 443 V202 Q949 184 931 184 H657"/>
+
+  <rect class="node accent" x="390" y="28" width="180" height="66" rx="16"/>
+  <text class="label" x="480" y="68">Goal</text>
+
+  <rect class="node" x="315" y="148" width="330" height="72" rx="16"/>
+  <text class="label" x="480" y="190">LLM selects next step</text>
+
+  <polygon class="node" points="480,255 600,310 480,365 360,310"/>
+  <text class="label" x="480" y="317">Tool needed?</text>
+
+  <rect class="node accent" x="55" y="425" width="245" height="70" rx="16"/>
+  <text class="label" x="177.5" y="467">Validate request</text>
+
+  <rect class="node" x="357" y="425" width="245" height="70" rx="16"/>
+  <text class="label" x="479.5" y="467">Execute tool</text>
+
+  <rect class="node" x="659" y="425" width="245" height="70" rx="16"/>
+  <text class="label" x="781.5" y="467">Observe result</text>
+
+  <rect class="node" x="659" y="271" width="245" height="78" rx="16"/>
+  <text class="label" x="781.5" y="317">Answer or ask user</text>
+
+  <text class="branch" x="307" y="294">Yes</text>
+  <text class="branch" x="622" y="294">No</text>
+  <text class="branch feedback-label" x="760" y="171">Result informs next step</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 550" role="img" aria-labelledby="title desc">
+  <title id="title">An LLM-based agent loop</title>
+  <desc id="desc">A goal leads to an LLM decision, an action, and an observation. The observation returns to the LLM for another decision, or the agent finishes.</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#292044"/><stop offset="1" stop-color="#17172e"/></linearGradient>
+    <marker id="arrow" markerUnits="userSpaceOnUse" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="14" refY="8" orient="auto"><path d="M2 2 14 8 2 14Z" fill="#7be8f7"/></marker>
+    <marker id="feedback-arrow" markerUnits="userSpaceOnUse" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="14" refY="8" orient="auto"><path d="M2 2 14 8 2 14Z" fill="#c69bfa"/></marker>
+  </defs>
+  <rect x="1" y="1" width="738" height="548" rx="22" fill="#171429" stroke="#68528e" stroke-opacity=".7" stroke-width="2"/>
+  <g fill="none" stroke="#7be8f7" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M320 108 V150"/>
+    <path d="M320 238 V280"/>
+    <path d="M320 368 V410"/>
+    <path d="M460 193 H535"/>
+  </g>
+  <path d="M180 455 H99 V193 H177" fill="none" stroke="#c69bfa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#feedback-arrow)"/>
+  <g fill="url(#panel)" stroke="#ad80e7" stroke-width="2">
+    <rect x="180" y="28" width="280" height="80" rx="17"/>
+    <rect x="180" y="158" width="280" height="80" rx="17"/>
+    <rect x="180" y="288" width="280" height="80" rx="17"/>
+    <rect x="180" y="418" width="280" height="80" rx="17"/>
+    <rect x="548" y="159" width="160" height="76" rx="17"/>
+  </g>
+  <g fill="#f5f1ff" font-family="Avenir Next, Segoe UI, sans-serif" font-size="24" font-weight="700" text-anchor="middle">
+    <text x="320" y="77">Goal</text>
+    <text x="320" y="207">LLM: decide next step</text>
+    <text x="320" y="337">Execute action</text>
+    <text x="320" y="467">Observe result</text>
+    <text x="628" y="207">Finish</text>
+  </g>
+  <text x="75" y="336" fill="#d8b5ff" font-family="Avenir Next, Segoe UI, sans-serif" font-size="19" text-anchor="middle" transform="rotate(-90 75 336)">repeat</text>
+</svg>

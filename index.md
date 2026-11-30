@@ -26,7 +26,7 @@ permalink: /
     </div>
     <div class="hero-actions">
       <a class="button button-primary" href="{{ '/projects/' | relative_url }}">Explore projects</a>
-      <a class="button button-secondary" href="{{ '/articles/' | relative_url }}">Read the writing</a>
+      <a class="button button-secondary" href="{{ '/articles/' | relative_url }}">Read articles</a>
     </div>
   </div>
 </section>
@@ -54,7 +54,7 @@ permalink: /
   <div>
     <p class="eyebrow">Field notes</p>
     <h2 id="writing-title">The thinking behind the work.</h2>
-    <p>Short articles will unpack design choices, experiments, and lessons from the projects.</p>
+    <p>Start with the basics of AI agents, then explore how they use tools.</p>
   </div>
-  <a class="button button-secondary" href="{{ '/articles/' | relative_url }}">Visit the writing desk</a>
+  <a class="button button-secondary" href="{{ '/articles/' | relative_url }}">Explore articles</a>
 </section>

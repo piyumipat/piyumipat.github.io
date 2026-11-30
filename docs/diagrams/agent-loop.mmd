@@ -1,0 +1,6 @@
+flowchart TD
+    G[Goal] --> D[LLM: Decide next action]
+    D --> A[Execute action]
+    A --> O[Observe result]
+    O --> D
+    D --> F[Finish]

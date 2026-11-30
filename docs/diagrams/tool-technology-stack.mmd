@@ -1,0 +1,13 @@
+flowchart TD
+    L[LLM]
+    A[Agent application]
+    C[MCP client]
+    S[MCP server]
+    F[Tool implementation]
+    API[External shipping API]
+
+    L <-->|Function calling and results| A
+    A <--> C
+    C <-->|MCP| S
+    S <--> F
+    F <-->|API request + response| API

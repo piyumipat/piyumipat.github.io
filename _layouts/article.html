@@ -1,0 +1,19 @@
+---
+layout: default
+---
+
+<article class="article-page">
+  <div class="article-topline">
+    <a href="{{ '/articles/' | relative_url }}">← Articles</a>
+    <span>{{ page.date | date: '%d %B %Y' }}</span>
+  </div>
+  <div class="article-heading">
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.lumi_accent %}
+    <img class="article-lumi" src="{{ page.lumi_accent | relative_url }}" alt="" aria-hidden="true" width="1536" height="1024">
+    {% endif %}
+  </div>
+  <div class="article-content">
+    {{ content }}
+  </div>
+</article>

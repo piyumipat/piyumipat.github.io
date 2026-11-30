@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-labelledby="title desc">
+  <title id="title">Agent and environment</title>
+  <desc id="desc">The environment sends observations to the agent. The agent acts on the environment.</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#292044"/><stop offset="1" stop-color="#17172e"/></linearGradient>
+    <marker id="arrow" markerUnits="userSpaceOnUse" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="14" refY="8" orient="auto"><path d="M2 2 14 8 2 14Z" fill="#7be8f7"/></marker>
+  </defs>
+  <rect x="1" y="1" width="638" height="328" rx="22" fill="#171429" stroke="#68528e" stroke-opacity=".7" stroke-width="2"/>
+  <path d="M224 128 H412" fill="none" stroke="#7be8f7" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M416 217 H228" fill="none" stroke="#7be8f7" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="38" y="103" width="186" height="140" rx="18" fill="url(#panel)" stroke="#ad80e7" stroke-width="2"/>
+  <rect x="416" y="103" width="186" height="140" rx="18" fill="url(#panel)" stroke="#ad80e7" stroke-width="2"/>
+  <g fill="#f5f1ff" font-family="Avenir Next, Segoe UI, sans-serif" text-anchor="middle">
+    <text x="131" y="180" font-size="25" font-weight="700">Environment</text>
+    <text x="509" y="180" font-size="25" font-weight="700">Agent</text>
+  </g>
+  <g fill="#b9f3fa" font-family="Avenir Next, Segoe UI, sans-serif" font-size="20" text-anchor="middle">
+    <text x="320" y="105">Perception</text>
+    <text x="320" y="252">Action</text>
+  </g>
+</svg>

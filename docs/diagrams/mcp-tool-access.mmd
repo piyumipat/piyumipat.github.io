@@ -1,0 +1,6 @@
+flowchart LR
+    L[LLM] <--> H[Agent application]
+    H <--> C[MCP client]
+    C <-->|MCP| S[MCP server]
+    S <--> T1[Shipping rate tool]
+    S <--> T2[Shipment booking tool]

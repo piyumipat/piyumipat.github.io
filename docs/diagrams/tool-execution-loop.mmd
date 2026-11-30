@@ -1,0 +1,8 @@
+flowchart TD
+    G[Goal] --> M[LLM selects next step]
+    M --> D{Tool needed?}
+    D -->|Yes| V[Validate request]
+    V --> T[Execute tool]
+    T --> O[Observe result]
+    O -->|Result informs next step| M
+    D -->|No| F[Answer or ask user]

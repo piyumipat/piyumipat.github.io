@@ -15,7 +15,7 @@
         <a class="site-name" href="{{ '/' | relative_url }}"><span class="site-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.25 12 3l9 7.25V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><span>{{ site.title | escape }}</span></a>
         <nav aria-label="Main navigation">
           <a href="{{ '/projects/' | relative_url }}"{% if page.url contains '/projects/' %} aria-current="page"{% endif %}>Projects</a>
-          <a href="{{ '/articles/' | relative_url }}"{% if page.url contains '/articles/' %} aria-current="page"{% endif %}>Writing</a>
+          <a href="{{ '/articles/' | relative_url }}"{% if page.url contains '/articles/' %} aria-current="page"{% endif %}>Articles</a>
           <a class="nav-github" href="https://github.com/piyumipat">GitHub</a>
         </nav>
       </header>

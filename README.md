@@ -7,9 +7,11 @@ The purpose, content approach, and visual direction are recorded in [docs/CONCEP
 - `index.md` is the home page.
 - `projects/` contains short project pages.
 - `articles/` lists published writing.
+- `_posts/` contains articles included in the site build.
 - `_drafts/` holds articles still being edited; Jekyll does not publish them by default.
 - `_layouts/`, `assets/css/`, and `assets/images/` contain the shared page design and a copy of the banner.
-- `docs/` holds source documents for planning the portfolio; it is excluded from the built site.
+- `assets/images/cutouts/lumi/` holds website copies of reusable Lumi cutouts sourced from the sibling `avatar/assets/cutouts/lumi/` folder.
+- `docs/` holds the portfolio plan, figure style guide, and Mermaid sources for article diagrams; it is excluded from the built site.
 
 ## Preview locally
 

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 950" role="img" aria-labelledby="title desc">
+  <title id="title">How tool technologies fit together</title>
+  <desc id="desc">The LLM exchanges tool requests and results with the agent application. The application uses an MCP client and server to reach a tool implementation, which communicates with an external shipping API.</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1">
+      <stop stop-color="#292044"/>
+      <stop offset="1" stop-color="#17172e"/>
+    </linearGradient>
+    <marker id="arrow-back" markerUnits="userSpaceOnUse" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="2" refY="8" orient="auto">
+      <path d="M14 2 2 8 14 14Z" fill="#7be8f7"/>
+    </marker>
+    <marker id="arrow-forward" markerUnits="userSpaceOnUse" viewBox="0 0 16 16" markerWidth="16" markerHeight="16" refX="14" refY="8" orient="auto">
+      <path d="M2 2 14 8 2 14Z" fill="#7be8f7"/>
+    </marker>
+  </defs>
+  <style>
+    .node { fill: url(#panel); stroke: #ad80e7; stroke-width: 2; }
+    .accent { stroke: #7be8f7; }
+    .node-label { fill: #f5f1ff; font-family: Avenir Next, Segoe UI, sans-serif; font-size: 22px; font-weight: 700; text-anchor: middle; }
+    .edge-label { fill: #c8bddb; font-family: Avenir Next, Segoe UI, sans-serif; font-size: 16px; }
+    .exchange { fill: none; stroke: #7be8f7; stroke-width: 3.4; stroke-linecap: round; marker-start: url(#arrow-back); marker-end: url(#arrow-forward); }
+  </style>
+  <rect x="1" y="1" width="848" height="948" rx="22" fill="#171429" stroke="#68528e" stroke-opacity=".7" stroke-width="2"/>
+
+  <path class="exchange" d="M415 107 V183"/>
+  <path class="exchange" d="M415 272 V348"/>
+  <path class="exchange" d="M415 437 V513"/>
+  <path class="exchange" d="M415 602 V678"/>
+  <path class="exchange" d="M415 767 V843"/>
+
+  <rect class="node" x="200" y="30" width="430" height="65" rx="16"/>
+  <text class="node-label" x="415" y="70">LLM</text>
+  <rect class="node accent" x="200" y="195" width="430" height="65" rx="16"/>
+  <text class="node-label" x="415" y="235">Agent application</text>
+  <rect class="node" x="200" y="360" width="430" height="65" rx="16"/>
+  <text class="node-label" x="415" y="400">MCP client</text>
+  <rect class="node" x="200" y="525" width="430" height="65" rx="16"/>
+  <text class="node-label" x="415" y="565">MCP server</text>
+  <rect class="node" x="200" y="690" width="430" height="65" rx="16"/>
+  <text class="node-label" x="415" y="730">Tool implementation</text>
+  <rect class="node" x="200" y="855" width="430" height="65" rx="16"/>
+  <text class="node-label" x="415" y="895">External shipping API</text>
+
+  <text class="edge-label" x="646" y="151">Function calling + results</text>
+  <text class="edge-label" x="646" y="481">MCP</text>
+  <text class="edge-label" x="646" y="811">API request + response</text>
+</svg>
